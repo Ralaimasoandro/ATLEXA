@@ -1,0 +1,100 @@
+{
+  "currency": "MGA",
+  "currency_label": "Ar",
+  "tasks_per_day": 4,
+  "duration_days": 60,
+  "calculation": "daily_task_reward * tasks_per_day * duration_days",
+  "task_reward_rounding": "floor",
+  "plans": [
+    {
+      "level": "L1",
+      "activation_amount_ariary": 3000,
+      "reference_daily_gain_ariary": 450,
+      "per_task_gain_ariary": 112,
+      "duration_days": 60,
+      "displayed_total_ariary": 26880,
+      "effective_daily_task_total_ariary": 448
+    },
+    {
+      "level": "L2",
+      "activation_amount_ariary": 5000,
+      "reference_daily_gain_ariary": 750,
+      "per_task_gain_ariary": 187,
+      "duration_days": 60,
+      "displayed_total_ariary": 44880,
+      "effective_daily_task_total_ariary": 748
+    },
+    {
+      "level": "L3",
+      "activation_amount_ariary": 10000,
+      "reference_daily_gain_ariary": 1500,
+      "per_task_gain_ariary": 375,
+      "duration_days": 60,
+      "displayed_total_ariary": 90000,
+      "effective_daily_task_total_ariary": 1500
+    },
+    {
+      "level": "L4",
+      "activation_amount_ariary": 30000,
+      "reference_daily_gain_ariary": 4500,
+      "per_task_gain_ariary": 1125,
+      "duration_days": 60,
+      "displayed_total_ariary": 270000,
+      "effective_daily_task_total_ariary": 4500
+    },
+    {
+      "level": "L5",
+      "activation_amount_ariary": 60000,
+      "reference_daily_gain_ariary": 9000,
+      "per_task_gain_ariary": 2250,
+      "duration_days": 60,
+      "displayed_total_ariary": 540000,
+      "effective_daily_task_total_ariary": 9000
+    },
+    {
+      "level": "L6",
+      "activation_amount_ariary": 120000,
+      "reference_daily_gain_ariary": 18000,
+      "per_task_gain_ariary": 4500,
+      "duration_days": 60,
+      "displayed_total_ariary": 1080000,
+      "effective_daily_task_total_ariary": 18000
+    },
+    {
+      "level": "L7",
+      "activation_amount_ariary": 250000,
+      "reference_daily_gain_ariary": 37500,
+      "per_task_gain_ariary": 9375,
+      "duration_days": 60,
+      "displayed_total_ariary": 2250000,
+      "effective_daily_task_total_ariary": 37500
+    },
+    {
+      "level": "L8",
+      "activation_amount_ariary": 500000,
+      "reference_daily_gain_ariary": 75000,
+      "per_task_gain_ariary": 18750,
+      "duration_days": 60,
+      "displayed_total_ariary": 4500000,
+      "effective_daily_task_total_ariary": 75000
+    },
+    {
+      "level": "L9",
+      "activation_amount_ariary": 1000000,
+      "reference_daily_gain_ariary": 150000,
+      "per_task_gain_ariary": 37500,
+      "duration_days": 60,
+      "displayed_total_ariary": 9000000,
+      "effective_daily_task_total_ariary": 150000
+    },
+    {
+      "level": "L10",
+      "activation_amount_ariary": 2000000,
+      "reference_daily_gain_ariary": 300000,
+      "per_task_gain_ariary": 75000,
+      "duration_days": 60,
+      "displayed_total_ariary": 18000000,
+      "effective_daily_task_total_ariary": 300000
+    }
+  ]
+}

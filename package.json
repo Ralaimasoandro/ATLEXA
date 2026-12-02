@@ -1,0 +1,20 @@
+{
+  "name": "altexa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ALTEXA Premium Digital Platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.7",
+    "express": "^4.22.3",
+    "express-rate-limit": "^8.7.5",
+    "express-session": "^1.18.1",
+    "helmet": "^8.0.0"
+  },
+  "keywords": [],
+  "type": "commonjs"
+}
